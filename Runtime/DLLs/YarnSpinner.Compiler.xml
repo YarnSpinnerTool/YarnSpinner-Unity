@@ -1987,6 +1987,7 @@
             <item>Variable name</item>
             <item>Type names</item>
             </list></para>
+            <para>"Variable (Variable name) has been implicitly declared with multiple types: (Type names)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.TypeMismatch">
@@ -1997,21 +1998,15 @@
             <item>Expected type</item>
             <item>Actual type</item>
             </list></para>
+            <para>"Type mismatch: expected (Expected type), got (Actual type)"</para>
             </remarks>
         </member>
-        <member name="F:Yarn.Compiler.DiagnosticDescriptor.UndefinedVariable">
-            <summary>YS0003: Variable used without being declared</summary>
-            <remarks>
-            <para>Format placeholders:
-            <list type="number">
-            <item>Variable name</item>
-            </list></para>
-            </remarks>
-        </member>
+        <!-- Badly formed XML comment ignored for member "F:Yarn.Compiler.DiagnosticDescriptor.UndefinedVariable" -->
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.MissingDelimiter">
             <summary>YS0004: Missing node delimiter (=== or )</summary>
             <remarks>
             <para>Node is missing its start or end delimiter.</para>
+            <para>"Missing node delimiter"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.SyntaxError">
@@ -2021,30 +2016,22 @@
             <list type="number">
             <item>The error</item>
             </list></para>
+            <para>"Syntax error: (The error)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.UnclosedCommand">
             <summary>YS0006: Unclosed command (missing &gt;&gt;).</summary>
             <remarks>
             <para>A command was started with &lt;&lt;, but not closed with &gt;&gt;.</para>
+            <para>"Unclosed command: missing >>"</para>
             </remarks>
         </member>
-        <member name="F:Yarn.Compiler.DiagnosticDescriptor.UnclosedScope">
-            <summary>YS0007: A control flow block was not properly closed</summary>
-            <remarks>
-            <para>Unclosed control flow scope (missing endif, endonce, etc.)</para>
-            <para>Format placeholders:
-            <list type="number">
-            <item>"endif" or "endonce"</item>
-            <item>"if" or "once"</item>
-            <item>line number of opening context</item>
-            </list></para>
-            </remarks>
-        </member>
+        <!-- Badly formed XML comment ignored for member "F:Yarn.Compiler.DiagnosticDescriptor.UnclosedScope" -->
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.UnreachableCode">
             <summary>YS0008: Unreachable code detected</summary>
             <remarks>
             <para>Code that will never be executed has been detected.</para>
+            <para>"Unreachable code detected"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.UnreferencedNode">
@@ -2054,6 +2041,7 @@
             <list type="number">
             <item>Node names</item>
             </list></para>
+            <para>"Node '(Node names)' is never referenced"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.UnusedVariable">
@@ -2063,6 +2051,7 @@
             <list type="number">
             <item>Variable name</item>
             </list></para>
+            <para>"Variable '(Variable name)' is declared but never used"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.DuplicateNodeTitle">
@@ -2073,6 +2062,7 @@
             <list type="number">
             <item>Node title</item>
             </list></para>
+            <para>"Duplicate node title: '(Node title)'"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.UndefinedNode">
@@ -2082,6 +2072,7 @@
             <list type="number">
             <item>Node title</item>
             </list></para>
+            <para>"Jump to undefined node: '(Node title)'"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.UnknownFunction">
@@ -2091,6 +2082,7 @@
             <list type="number">
             <item>Function name</item>
             </list></para>
+            <para>"Unknown function call: no declaration found for (Function name)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.WrongFunctionParameters">
@@ -2100,6 +2092,7 @@
             <list type="number">
             <item>Function name</item>
             </list></para>
+            <para>"Invalid function call: (Function name)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.CyclicDependency">
@@ -2109,6 +2102,7 @@
             <list type="number">
             <item>Error message</item>
             </list></para>
+            <para>"Cyclic dependency detected: (Error message)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.UnknownCharacter">
@@ -2118,12 +2112,14 @@
             <list type="number">
             <item>Character name</item>
             </list></para>
+            <para>"Unknown character: '(Character name)'"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.LinesCantHaveLineAndShadowTag">
             <summary>YS0017: Lines cannot have both a '#line' tag and a '#shadow' tag.</summary>
             <remarks>
             <para>Shadow tags represent copies of another line elsewhere, and don't get their own line ID.</para>
+            <para>"Lines cannot have both a '#line' tag and a '#shadow' tag."</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.DuplicateLineID">
@@ -2134,6 +2130,7 @@
             <list type="number">
             <item>Line ID</item>
             </list></para>
+            <para>"Duplicate line ID '(Line ID)'"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.LineContentAfterCommand">
@@ -2144,6 +2141,7 @@
             <list type="number">
             <item>Dialogue content</item>
             </list></para>
+            <para>"Dialogue "(Dialogue content)" content found following a command. Commands should be on their own line."</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.CommandFollowingLine">
@@ -2154,22 +2152,11 @@
             <list type="number">
             <item>Content</item>
             </list></para>
+            <para>"Command "(Content)" found following a line of dialogue. Commands should start on a new line."</para>
             </remarks>
         </member>
-        <member name="F:Yarn.Compiler.DiagnosticDescriptor.StrayCommandEnd">
-            <summary>YS0021: Stray command end marker without matching start marker.</summary>
-            <remarks>
-            </remarks>
-        </member>
-        <member name="F:Yarn.Compiler.DiagnosticDescriptor.UnenclosedCommand">
-            <summary>YS0022: Command keyword appearing outside of command markers</summary>
-            <remarks>
-            <para>Format placeholders:
-            <list type="number">
-            <item>Command keyword</item>
-            </list></para>
-            </remarks>
-        </member>
+        <!-- Badly formed XML comment ignored for member "F:Yarn.Compiler.DiagnosticDescriptor.StrayCommandEnd" -->
+        <!-- Badly formed XML comment ignored for member "F:Yarn.Compiler.DiagnosticDescriptor.UnenclosedCommand" -->
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.InvalidNodeName">
             <summary>YS0027: Node title or subtitle contains invalid characters</summary>
             <remarks>
@@ -2179,6 +2166,7 @@
             <item>"title" or "subtitle"</item>
             <item>The invalid character</item>
             </list></para>
+            <para>"Unexpected '(The invalid character)' in node ("title" or "subtitle"). Titles can only contain letters, numbers, and underscores."</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.TypeInferenceFailure">
@@ -2189,6 +2177,7 @@
             <list type="number">
             <item>Variable name</item>
             </list></para>
+            <para>"Can't determine type of (Variable name) given its usage. Manually specify its type with a declare statement."</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.ExpressionTypeUndetermined">
@@ -2199,6 +2188,7 @@
             <list type="number">
             <item>Expression</item>
             </list></para>
+            <para>"Can't determine the type of the expression (Expression)."</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.SmartVariableReadOnly">
@@ -2210,6 +2200,7 @@
             <item>Variable name</item>
             <item>Variable definition expression</item>
             </list></para>
+            <para>"(Variable name) cannot be modified (it's a smart variable and is always equal to (Variable definition expression))"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.NodeGroupMissingWhen">
@@ -2220,6 +2211,7 @@
             <list type="number">
             <item>Node group name</item>
             </list></para>
+            <para>"All nodes in the group '(Node group name)' must have a 'when' clause (use 'when: always' if you want this node to not have any conditions)."</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.DuplicateSubtitle">
@@ -2231,6 +2223,7 @@
             <item>Group name</item>
             <item>Subtitle</item>
             </list></para>
+            <para>"More than one node in group (Group name) has subtitle (Subtitle)."</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.EmptyNode">
@@ -2241,6 +2234,7 @@
             <list type="number">
             <item>Node title</item>
             </list></para>
+            <para>"Node "(Node title)" is empty and will not be included in the compiled output."</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.InvalidLibraryFunction">
@@ -2252,6 +2246,7 @@
             <item>Function name</item>
             <item>Reason</item>
             </list></para>
+            <para>"Function (Function name) cannot be used in Yarn Spinner scripts: (Reason)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.EnumDeclarationError">
@@ -2262,6 +2257,7 @@
             <list type="number">
             <item>Error message</item>
             </list></para>
+            <para>"(Error message)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.LanguageVersionTooLow">
@@ -2272,6 +2268,7 @@
             <list type="number">
             <item>Message</item>
             </list></para>
+            <para>"(Message)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.InvalidLiteralValue">
@@ -2282,6 +2279,7 @@
             <list type="number">
             <item>Error message</item>
             </list></para>
+            <para>"(Error message)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.InvalidMemberAccess">
@@ -2292,6 +2290,7 @@
             <list type="number">
             <item>Error message</item>
             </list></para>
+            <para>"(Error message)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.RedeclarationOfExistingVariable">
@@ -2302,6 +2301,7 @@
             <list type="number">
             <item>Variable name</item>
             </list></para>
+            <para>"Redeclaration of existing variable (Variable name)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.RedeclarationOfExistingType">
@@ -2312,6 +2312,7 @@
             <list type="number">
             <item>Type name</item>
             </list></para>
+            <para>"Can't create a new type (Type name): a type with this name already exists"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.InternalError">
@@ -2322,6 +2323,7 @@
             <list type="number">
             <item>Error text</item>
             </list></para>
+            <para>"Internal compiler error: (Error text)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.UnknownLineIDForShadowLine">
@@ -2331,18 +2333,21 @@
             <list type="number">
             <item>Line ID</item>
             </list></para>
+            <para>"Unknown line ID (Line ID) for shadow line"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.ShadowLinesCantHaveExpressions">
             <summary>YS0043: Shadow lines contains an expression</summary>
             <remarks>
             <para>Shadow lines must be text, and not contain any expressions.</para>
+            <para>"Shadow lines must not have expressions"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.ShadowLinesMustHaveSameTextAsSource">
             <summary>YS0044: Shadow line contains different text than its source</summary>
             <remarks>
             <para>Shadow lines are copies of their source lines, and must have the exact same text as their source line.</para>
+            <para>"Shadow lines must have the same text as their source"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.SmartVariableLoop">
@@ -2353,6 +2358,7 @@
             <item>Variable reference</item>
             <item>Smart variable</item>
             </list></para>
+            <para>"Smart variables cannot contain reference loops (referencing (Variable reference) here creates a loop for the smart variable (Smart variable))."</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.NullDefaultValue">
@@ -2363,6 +2369,7 @@
             <item>Variable name</item>
             <item>Type name</item>
             </list></para>
+            <para>"Variable declaration (Variable name) (type (Type name)) has a null default value. This is not allowed."</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.TypeSolverTimeout">
@@ -2373,17 +2380,10 @@
             <list type="number">
             <item>Time limit in seconds</item>
             </list></para>
+            <para>"Expression failed to resolve in a reasonable time ((Time limit in seconds)). Try simplifying this expression."</para>
             </remarks>
         </member>
-        <member name="F:Yarn.Compiler.DiagnosticDescriptor.SingularCommandWrap">
-            <summary>YS0048: Dialogue begins and ends with single chevrons</summary>
-            <remarks>
-            <para>Format placeholders:
-            <list type="number">
-            <item>Line content</item>
-            </list></para>
-            </remarks>
-        </member>
+        <!-- Badly formed XML comment ignored for member "F:Yarn.Compiler.DiagnosticDescriptor.SingularCommandWrap" -->
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.TypeCheckerError">
             <summary>YS0050: An error occurred in resolving this expression's type.</summary>
             <remarks>
@@ -2392,18 +2392,21 @@
             <list type="number">
             <item>The error message</item>
             </list></para>
+            <para>"(The error message)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.NodeMissingTitle">
             <summary>YS0051: Node is missing its title</summary>
             <remarks>
             <para>A node is missing its title header.</para>
+            <para>"Nodes must have a title"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.NodeHasMoreThanOneTitle">
             <summary>YS0052: Node has more than one title</summary>
             <remarks>
             <para>A node has more than one title.</para>
+            <para>"Nodes must have a single title header"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.DeclarationValueDoesntMatchType">
@@ -2416,6 +2419,7 @@
             <item>Expression</item>
             <item>Expression's type</item>
             </list></para>
+            <para>"(Variable name) is declared to be a (Declared type), but its initial value '(Expression)' is a (Expression's type)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.UnknownCommand">
@@ -2425,6 +2429,7 @@
             <list type="number">
             <item>Command name</item>
             </list></para>
+            <para>"Unknown command: (Command name)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.WrongCommandParameterCount">
@@ -2436,12 +2441,14 @@
             <item>Number of parameters used</item>
             <item>Number of parameters expected</item>
             </list></para>
+            <para>"Command (Command name) was called with (Number of parameters used) parameters, but expected (Number of parameters expected)"</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.MultipleLineOrShadowIDsOnALine">
             <summary>YS0062: Dialogue has multiple '#line' or '#shadow' IDs.</summary>
             <remarks>
             <para>Lines of dialogue can only have a single line ID or shadow line, having multiple means we cannot uniquely identify this line.</para>
+            <para>"Dialogue has multiple '#line' or '#shadow' IDs."</para>
             </remarks>
         </member>
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.MarkupFailedToParse">
@@ -2452,18 +2459,10 @@
             <list type="number">
             <item>Markup parse message</item>
             </list></para>
+            <para>"Dialogue has malformed or invalid markup. (Markup parse message)"</para>
             </remarks>
         </member>
-        <member name="F:Yarn.Compiler.DiagnosticDescriptor.RogueChevronWithCommand">
-            <summary>YS0064: Extra chevrons on the same line as a command.</summary>
-            <remarks>
-            <para>Commands must start on their own line and should not have additional chevrons before or after. This is often indicative of a mistake.</para>
-            <para>Format placeholders:
-            <list type="number">
-            <item>Command content</item>
-            </list></para>
-            </remarks>
-        </member>
+        <!-- Badly formed XML comment ignored for member "F:Yarn.Compiler.DiagnosticDescriptor.RogueChevronWithCommand" -->
         <member name="F:Yarn.Compiler.DiagnosticDescriptor.UseOfUndeclaredFunctionsInV4IsDeprecated">
             <summary>YS0065: Use of undeclared functions is deprecated</summary>
             <remarks>
@@ -2471,6 +2470,40 @@
             <list type="number">
             <item>Function name</item>
             </list></para>
+            <para>"Function (Function name) is unknown. You should declare it in your game so that the Yarn Spinner compiler is aware of it. This will become an error in future versions."</para>
+            </remarks>
+        </member>
+        <member name="F:Yarn.Compiler.DiagnosticDescriptor.InvalidParameterInDefinitionsFile">
+            <summary>YS0066: Invalid parameter in definitions file</summary>
+            <remarks>
+            <para>Format placeholders:
+            <list type="number">
+            <item>Function name</item>
+            <item>Parameter name</item>
+            <item>Error message</item>
+            </list></para>
+            <para>"Function (Function name) has invalid parameter (Parameter name): (Error message)"</para>
+            </remarks>
+        </member>
+        <member name="F:Yarn.Compiler.DiagnosticDescriptor.InvalidReturnTypeInDefinitionsFile">
+            <summary>YS0067: Invalid return type in definitions file</summary>
+            <remarks>
+            <para>Format placeholders:
+            <list type="number">
+            <item>Function name</item>
+            <item>Return type</item>
+            </list></para>
+            <para>"Function (Function name) has invalid return type (Return type)"</para>
+            </remarks>
+        </member>
+        <member name="F:Yarn.Compiler.DiagnosticDescriptor.MissingPropertyInDefinitionsFile">
+            <summary>YS0068: Missing property in definitions file</summary>
+            <remarks>
+            <para>Format placeholders:
+            <list type="number">
+            <item>Missing property name</item>
+            </list></para>
+            <para>"Action is missing property (Missing property name)"</para>
             </remarks>
         </member>
         <member name="M:Yarn.Compiler.DiagnosticDescriptor.GetDescriptorDictionary">
@@ -6167,6 +6200,21 @@
             Defines the source generated JSON serialization contract metadata for a given type.
             </summary>
         </member>
+        <member name="P:Yarn.Compiler.SourceGenerationContext.ListCommand">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Yarn.Compiler.SourceGenerationContext.ListFunction">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Yarn.Compiler.SourceGenerationContext.ListParameter">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
         <member name="P:Yarn.Compiler.SourceGenerationContext.ListString">
             <summary>
             Defines the source generated JSON serialization contract metadata for a given type.
@@ -6193,6 +6241,46 @@
             </summary>
         </member>
         <member name="P:Yarn.Compiler.SourceGenerationContext.LocalizationInfo">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Yarn.Compiler.SourceGenerationContext.DefinitionsFile">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Yarn.Compiler.SourceGenerationContext.Command">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Yarn.Compiler.SourceGenerationContext.Function">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Yarn.Compiler.SourceGenerationContext.Location">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Yarn.Compiler.SourceGenerationContext.Parameter">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Yarn.Compiler.SourceGenerationContext.Position">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Yarn.Compiler.SourceGenerationContext.Return">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Yarn.Compiler.SourceGenerationContext.Type">
             <summary>
             Defines the source generated JSON serialization contract metadata for a given type.
             </summary>
@@ -6260,7 +6348,12 @@
         </member>
         <member name="F:Yarn.Compiler.Project.YarnSpinnerProjectVersion5">
             <summary>
-             A version number representing project version 4 (released with Yarn Spinner 3.3.0).
+             A version number representing project version 5 (released with Yarn Spinner 3.3.0).
+            </summary>
+        </member>
+        <member name="F:Yarn.Compiler.Project.SerializationOptions">
+            <summary>
+            The serialization options used for serializing and deserializing Yarn Projects and Definitions files.
             </summary>
         </member>
         <member name="M:Yarn.Compiler.Project.#ctor">
@@ -6523,12 +6616,23 @@
         <member name="M:Yarn.Compiler.Definitions.#ctor(System.String,System.Int32)">
             <inheritdoc cref="M:Yarn.Compiler.Definitions.#ctor(System.ReadOnlyMemory{System.Byte},System.Int32)" />
         </member>
+        <member name="F:Yarn.Compiler.Definitions.diagnostics">
+            <summary>
+            The collection of <see cref="T:Yarn.Compiler.Diagnostic"/> objects representing issues found when loading the definitions.
+            </summary>
+        </member>
         <member name="M:Yarn.Compiler.Definitions.#ctor(System.ReadOnlyMemory{System.Byte},System.Int32)">
             <summary>
             Creates a new definition from the provided json source
             </summary>
             <param name="source">The source JSON of the definitions</param>
             <param name="projectFileVersion">The version number of the project file</param>
+        </member>
+        <member name="T:Yarn.Compiler.DiagnosticException">
+            <summary>
+            An exception that represents a diagnostic being emitted.
+            Use this when you want to indicate a failure and provide additional context.
+            </summary>
         </member>
         <member name="P:Yarn.Compiler.SmartVariableCompiler.CurrentNode">
             <inheritdoc />

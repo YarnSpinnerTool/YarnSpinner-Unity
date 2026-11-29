@@ -2265,6 +2265,9 @@
             <summary>
             Informs the responder that dialogue is finishing
             </summary>
+            <remarks>
+            This is called however the dialogue ends: reaching the end, being stopped, or having its cancellation token cancelled.
+            </remarks>
         </member>
         <member name="M:Yarn.IDialogueResponder.PrepareForLines(System.Collections.Generic.List{System.String},System.Threading.CancellationToken)">
             <summary>
