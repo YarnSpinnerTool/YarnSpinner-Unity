@@ -460,6 +460,15 @@ namespace Yarn.Unity
                     status = PresentationStatus.OptionsWaiting;
                     return;
 
+                case PresentationStatus.OptionsWaiting:
+                    // We're showing options, and the user has requested skipping over it.
+                    // We'll only request next content (i.e. skip over the options) if the runner actually permits doing so.
+                    if (runner.allowOptionFallthrough)
+                    {
+                        runner.RequestNextContent();
+                    }
+                    break;
+
                 // we're now either a command and can't really know when we're finished
                 // or we're an already presented option
                 // either way we just want the next piece of content please

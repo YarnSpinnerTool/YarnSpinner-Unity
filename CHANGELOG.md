@@ -11,6 +11,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Changed
 
 - renamed `isDialogueRunningCompletionSource` and `dialogueCancellationCompletion` inside the runner to `dialogueCompletionSource` and `dialogueStopCompletion` to better reflect their use
+- `LineAdvancer` will now only request that options be skipped if the dialogue runner is configured to allow skipping options.
 
 ### Fixed
 

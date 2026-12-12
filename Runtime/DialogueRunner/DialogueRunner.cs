@@ -280,7 +280,7 @@ namespace Yarn.Unity
         [Group("Behaviour")]
         public bool runSelectedOptionAsLine = false;
 
-        [SerializeField] private bool allowOptionFallthrough = true;
+        public bool allowOptionFallthrough = true;
 
         /// <summary>
         /// Gets or sets the collection of dialogue presenters attached to this
