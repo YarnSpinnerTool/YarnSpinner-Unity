@@ -5,6 +5,7 @@ Yarn Spinner is licensed to you under the terms found in the file LICENSE.md.
 #if USE_UNITY_LOCALIZATION
 
 using System.Collections.Generic;
+using System.Linq;
 using System.Threading;
 using UnityEngine;
 using UnityEngine.Localization;
@@ -56,6 +57,24 @@ namespace Yarn.Unity.UnityLocalization
                 // The line had metadata, but it wasn't a shadow line.
                 return null;
             }
+        }
+
+        public string GetStringValue()
+        {
+            string tagList = string.Join(";", tags.Select(t => "#" + t));
+            return $"node={nodeName};{tagList}";
+        }
+
+        public void UpdateFromString(string value)
+        {
+            var parts = value.Split(';', System.StringSplitOptions.RemoveEmptyEntries);
+
+            this.tags = parts.Where(p => p.StartsWith("#")).Select(p => p[1..]).ToArray();
+
+            this.nodeName = parts
+                .Where(p => p.StartsWith("node="))
+                .Select(a => a["node=".Length..])
+                .FirstOrDefault();
         }
     }
 

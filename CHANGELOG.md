@@ -8,6 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Added
 
+- The [Google Sheets extension for Unity Localisation](https://docs.unity3d.com/Packages/com.unity.localization@2.0/manual/Google-Sheets.html) now stores and preserves Yarn Spinner line metadata. This means it works with [shadow lines](https://yarnspinner.dev/docs/yarn/03-advanced/06-shadow-lines/).
+  - Add the 'Yarn Spinner Line Metadata Column' to the list of columns in your sheet for this to work.
+
 ### Changed
 
 - renamed `isDialogueRunningCompletionSource` and `dialogueCancellationCompletion` inside the runner to `dialogueCompletionSource` and `dialogueStopCompletion` to better reflect their use
